@@ -4,8 +4,21 @@
 
 Monitor, dispatch, and manage all your AI agents from one dashboard. See what they're doing, track missions through a Kanban board, get Telegram notifications when tasks complete, and keep everything under control.
 
-<!-- Add a demo GIF here -->
-<!-- ![Claw-Man Dashboard](./assets/demo.gif) -->
+### Landing Page
+
+![Landing Page](./images/home.png)
+
+### Mission Control Dashboard
+
+Monitor all your agents, recent missions, and live activity feed in one view. Dispatch tasks to any agent with a single click.
+
+![Dashboard](./images/dashboard.png)
+
+### Kanban Mission Board
+
+Track every task through its lifecycle -- from queued to done. Click any card to see full agent output, errors, and timeline.
+
+![Mission Board](./images/tasks.png)
 
 ## Features
 
